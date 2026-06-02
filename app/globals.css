@@ -1,0 +1,145 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background:
+    radial-gradient(circle at top left, #0f172a, transparent 30%),
+    radial-gradient(circle at bottom right, #111827, transparent 30%),
+    #050816;
+
+  color: white;
+  overflow-x: hidden;
+}
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: cyan;
+  border-radius: 20px;
+}
+
+/* NEON */
+
+.neon-text {
+  text-shadow:
+    0 0 5px cyan,
+    0 0 10px cyan,
+    0 0 20px cyan;
+}
+
+/* GLASS */
+
+.glass {
+  background: rgba(255,255,255,0.08);
+
+  backdrop-filter: blur(14px);
+
+  border: 1px solid rgba(255,255,255,0.1);
+
+  box-shadow:
+    0 8px 32px rgba(0,0,0,0.3);
+}
+
+/* PREMIUM PROFILE CARD */
+
+.profile-card {
+
+  position: relative;
+
+  width: 420px;
+
+  height: 520px;
+
+  border-radius: 30px;
+
+  overflow: hidden;
+
+  background: rgba(255,255,255,0.05);
+
+  backdrop-filter: blur(20px);
+
+  border: 1px solid rgba(255,255,255,0.1);
+
+  animation: floatCard 5s ease-in-out infinite;
+
+  box-shadow:
+    0 0 30px rgba(0,255,255,0.15),
+    0 0 80px rgba(0,255,255,0.08);
+}
+
+/* Moving Glow */
+
+.profile-card::before {
+
+  content: "";
+
+  position: absolute;
+
+  top: -50%;
+
+  left: -50%;
+
+  width: 200%;
+
+  height: 200%;
+
+  background: linear-gradient(
+    45deg,
+    transparent,
+    rgba(0,255,255,0.25),
+    transparent
+  );
+
+  animation: shine 5s linear infinite;
+
+  z-index: 1;
+}
+
+.profile-card img {
+  position: relative;
+  z-index: 2;
+}
+
+@keyframes shine {
+
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+
+}
+
+@keyframes floatCard {
+
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-15px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+
+}
+
+
+
+/* SECTION */
+
+section {
+  position: relative;
+  z-index: 2;
+}
