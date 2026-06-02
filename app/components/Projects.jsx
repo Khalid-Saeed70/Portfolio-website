@@ -11,7 +11,7 @@ const projects = [
   {
     title: "Crowdfunding Platform",
 
-    image: "/images/project1.png",
+    image: "/images/project.png",
 
     description:
       "A full-stack crowdfunding platform where creators can launch fundraising campaigns and investors can securely support approved projects. Includes authentication, admin approval workflow, donation tracking, PDF receipts, project management and a responsive modern UI.",

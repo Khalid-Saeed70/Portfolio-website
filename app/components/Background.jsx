@@ -1,6 +1,7 @@
 "use client";
 
-import Particles from "react-tsparticles";
+import Particles from "@tsparticles/react";
+import { loadSlim } from "@tsparticles/slim";
 
 export default function Background() {
 
